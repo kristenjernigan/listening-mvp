@@ -7,9 +7,11 @@
 
 ## Module A: Everyone Is an Antenna
 
-### Learning Objective
+Learning Objective
 
 Recognize why delivery staff are essential to market sensing and reframe everyday client friction into separable, fundable needs.
+
+## A1. Why Delivery Staff?
 
 > **Core Premise:** Business development is not a single job title or a sales pitch. Engineers in sprint reviews and designers in research sessions hear things formal BD never will. When we rely on a single person to catch everything, insights slip away—because an insight nobody wrote down is an insight the company never had.
 
