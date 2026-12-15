@@ -1,11 +1,9 @@
-<!--
-author:   CivicActions Workforce Development
-email:    training@civicactions.com
-version:  1.0.0
-language: en
-narrator: US English Female
-comment:  Module A — Everyone Is an Antenna (Listening Training)
--->
+# Everyone Is an Antenna: Everyday Client Signal Spotting
+
+* **Total Time:** ~60 minutes (four 15-minute modules)
+* **Audience:** All CivicActions delivery staff (Engineering, UX/Design, Product, DevOps, Delivery)
+* **Your Goal:** Learn how to spot client signals in daily work, protect federal scope and ethics boundaries, and share what you hear in your project's `-int` Slack channel—with zero routing or analysis required.
+
 
 # Module A: Everyone Is an Antenna
 
