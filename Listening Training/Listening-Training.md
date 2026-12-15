@@ -7,9 +7,7 @@
 
 ## Module A: Everyone Is an Antenna
 
-Learning Objective
-
-Recognize why delivery staff are essential to market sensing and reframe everyday client friction into separable, fundable needs.
+**Learning Objective:** Recognize why delivery staff are essential to market sensing and reframe everyday client friction into separable, fundable needs.
 
 ## A1. Why Delivery Staff?
 
