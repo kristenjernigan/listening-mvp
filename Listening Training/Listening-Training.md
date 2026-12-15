@@ -5,9 +5,9 @@
 * **Your Goal:** Learn how to spot client signals in daily work, protect federal scope and ethics boundaries, and share what you hear in your project's `-int` Slack channel—with zero routing or analysis required.
 
 
-# Module A: Everyone Is an Antenna
+## Module A: Everyone Is an Antenna
 
-## Learning Objective
+### Learning Objective
 
 Recognize why delivery staff are essential to market sensing and reframe everyday client friction into separable, fundable needs.
 
