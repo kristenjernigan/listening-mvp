@@ -73,7 +73,7 @@ A complaint about delivery reads like feedback on us. The same fact—framed wit
 
 
 
-# Module B: What to Listen For — Signals vs. Noise (~15 Minutes)
+# Module B: What to Listen For — Signals vs. Noise
 
 **Learning Objective:** Spot procurement trigger words and signal clusters, and distinguish actionable buying signals from wishful comments.
 
@@ -141,7 +141,7 @@ RFIs, Sources Sought, and drafting new requirements/SOWs signal a new competed a
 
 ---
 
-# Module C: The Guardrails — Trust, Scope & FAR Boundaries (~15 Minutes)
+# Module C: The Guardrails — Trust, Scope & FAR Boundaries
 
 **Learning Objective:** Apply federal contracting boundaries (CO authority, scope limits, FAR red lines) when responding to client requests in real time.
 
@@ -192,7 +192,7 @@ Once an RFP is "on the street," direct communication is prohibited and can be gr
 
 ---
 
-# Module D: The 5-Minute Capture Habit & Practice (~15 Minutes)
+# Module D: The 5-Minute Capture Habit & Practice
 
 **Learning Objective:** Execute Stage 2 of the Client Signals loop by sharing a clear, low-friction `-int` Slack post.
 
