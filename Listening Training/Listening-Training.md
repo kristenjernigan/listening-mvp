@@ -94,6 +94,8 @@ Patterns beat single words. Pay close attention when **two or three cues align**
 2. **Expansion Intent:** "Could you all also…," "We're thinking about the next phase," "Other teams ask how you did X."
 3. **Authority Cues:** A budget officer or Contracting Officer joins the thread, "I'd have to check with contracts," or new decision-makers appear.
 
+!?[Six Trigger Words and Three Signal Families]([path/to/your-video.mp4](https://github.com/kristenjernigan/listening-mvp/blob/main/Listening%20Training/media/B1.mp4)
+
 > **\[VIDEO PLACEHOLDER — Google Vids (~3–4 min)\]**
 >
 > **Prompt for Google Vids:** Create a 3-to-4-minute animated explainer titled *"Signals vs. Wishes: Training Your Ear."* Open with the 6 procurement buzzwords (`out-of-scope`, `mod`, `ceiling`, `follow-on`, `bridge`, `option year`). Show how single words matter less than patterns across Money, Expansion, and Authority. Then contrast a "Wishful Comment" (*"Wouldn't it be nice if we had a dashboard someday?"*) against a "Buying Signal" (*"Our COR asked if we can roll this into the next option year before Friday"*), walking through the 5-part test: Money, Authority, Specificity, Repetition, Action.
