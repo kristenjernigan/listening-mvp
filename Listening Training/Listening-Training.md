@@ -94,7 +94,7 @@ Patterns beat single words. Pay close attention when **two or three cues align**
 2. **Expansion Intent:** "Could you all also…," "We're thinking about the next phase," "Other teams ask how you did X."
 3. **Authority Cues:** A budget officer or Contracting Officer joins the thread, "I'd have to check with contracts," or new decision-makers appear.
 
-!?[Six Trigger Words and Three Signal Families]([path/to/your-video.mp4](https://github.com/kristenjernigan/listening-mvp/blob/main/Listening%20Training/media/B1.mp4)
+!?[Six Trigger Words and Three Signal Families]([https://github.com/kristenjernigan/listening-mvp/blob/main/Listening%20Training/media/B1.mp4])
 
 > **\[VIDEO PLACEHOLDER — Google Vids (~3–4 min)\]**
 >
